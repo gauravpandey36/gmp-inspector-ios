@@ -13,8 +13,14 @@ You almost always DO have access. **Do not** tell Gourav "I don't have access to
 Pharma quality/compliance leader + independent GxP-AI researcher (employed at Takeda; personal research is employer-neutral, fictional "GeneriCorp Therapeutics"). Voice: **"the model is the least important part; the harness is the most important."** Assistive AI welcome, autonomous gated, a human always signs.
 
 ## Where everything lives (on Gouravs-Mac-mini)
-- **API keys:** `~/Library/Mobile Documents/com~apple~CloudDocs/PJ_Memory/.secrets/api_keys.env` — key *names* only: `OPENROUTER_API_KEY`, `X_BEARER_TOKEN` (real X API v2), `XAI_API_KEY`, `SCITE_API_KEY`, `PANGRAM_API_KEY`, and others. **Load the key inside a script run on the Mac; never print a value.**
-- **Railway:** account `gaurav_pandey36` (Railway CLI, run on the Mac).
+- **API keys** — all in `~/Library/Mobile Documents/com~apple~CloudDocs/PJ_Memory/.secrets/api_keys.env`. **Load inside a script run on the Mac; never print a value.** Names:
+  - LLM / gateway: `OPENROUTER_API_KEY` (multi-model gateway, preferred), `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`, `XAI_API_KEY` (Grok)
+  - GPU compute: `RUNPOD_API_KEY` (runpodctl), `LAMBDA_API_KEY` (Lambda Labs)
+  - Research: `SCITE_API_KEY`, `ELICIT_API_KEY`, `SEARCHAPI_KEY`
+  - X / social: `X_BEARER_TOKEN` (X API v2)
+  - Voice / video: `ELEVENLABS_API_KEY`, `FISH_AUDIO_API_KEY`, `HEYGEN_API_KEY`
+  - Other: `PANGRAM_API_KEY` (AI-text detection), `TYPESAFE_API_KEY` (image), `YAHOO_EMAIL` + `YAHOO_APP_PASSWORD`
+- **Deploy / compute CLIs (already logged in on the Mac — use via `_host`):** `railway` (account `gaurav_pandey36@yahoo.com`), `runpodctl`, `gh`. GPU jobs run on RunPod or Lambda.
 - **Research:** `~/GeneriCorp/` (note: `gxp_rea_full_build` = PROPRIETARY harness, do NOT publish) and `~/Downloads/`.
 - **Tools already built (`~/Downloads/`):** `x_search.py "query" [n]` (X recent search), `x_thread.py <tweet_id> [handle]` (full thread + quote-tweets), `agent_force_protocol_v3.py` (OpenRouter gateway + key loader).
 
